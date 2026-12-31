@@ -80,6 +80,8 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=konanguyen&show_icons=true&hide_border=true&bg_color=00000000" alt="konanguyen GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=konanguyen&layout=compact&hide_border=true&bg_color=00000000" alt="konanguyen top languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=konanguyen&theme=transparent" alt="konanguyen GitHub stats" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=konanguyen&theme=transparent" alt="konanguyen top languages" height="175" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=konanguyen&theme=transparent&hide_border=true" alt="konanguyen GitHub streak" height="175" />
 </div>
